@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ashwini Kumar Vishwakarma</h1>
 
-<h3 align="center">Backend Developer | AI & Computer Vision | Cloud-Native</h3>
+<h3 align="center">Backend Developer | AI/ML | Cloud-Native</h3>
 
 <p align="center">
   Building scalable backend systems and AI-powered applications 🚀
